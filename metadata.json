@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Plano de Negócios - Boutique de Carnes",
+  "description": "Sistema completo para elaboração e análise de plano de negócios para boutique de carnes premium em Jundiaí-SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
